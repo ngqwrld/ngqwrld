@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1a2e,100:16213e&height=200&section=header&text=Neiver%20Granados&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Desarrollador%20de%20Software%20%20·%20%20IoT%20%20·%20%20Inteligencia%20Artificial&descAlignY=58&descSize=16&descColor=8b949e" />
+<img width="100%" src="./assets/header.svg" alt="Neiver Granados — Desarrollador de Software · IoT · Inteligencia Artificial" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Tecn%C3%B3logo+en+Desarrollo+de+Sistemas+Inform%C3%A1ticos+%E2%80%94+UTS;ESP32-CAM+%2B+YOLO11n+%E2%86%92+ocupaci%C3%B3n+en+tiempo+real;FastAPI+%C2%B7+Supabase+%C2%B7+Render+%C2%B7+Vercel;Java+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+PHP;Model+Context+Protocol+(MCP)+%E2%86%92+IA+conectada" alt="Typing SVG" /></a>
 
