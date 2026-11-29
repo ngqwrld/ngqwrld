@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/header.svg" alt="Neiver Granados — Desarrollador de Software · IoT · Inteligencia Artificial" />
+<img width="100%" src="./assets/banner-neiver.svg" alt="Neiver Granados — Desarrollador de Software · IoT · Inteligencia Artificial" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Tecn%C3%B3logo+en+Desarrollo+de+Sistemas+Inform%C3%A1ticos+%E2%80%94+UTS;ESP32-CAM+%2B+YOLO11n+%E2%86%92+ocupaci%C3%B3n+en+tiempo+real;FastAPI+%C2%B7+Supabase+%C2%B7+Render+%C2%B7+Vercel;Java+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+PHP;Model+Context+Protocol+(MCP)+%E2%86%92+IA+conectada" alt="Typing SVG" /></a>
 
