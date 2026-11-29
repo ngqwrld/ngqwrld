@@ -23,7 +23,7 @@ Estudiante de **Tecnología en Desarrollo de Sistemas Informáticos** en la Univ
 const neiver = {
   ubicacion: "Bucaramanga, Colombia",
   estudia:   "Tecnología en Desarrollo de Sistemas Informáticos — UTS",
-  enfoque:   ["Backend", "Machine Learning", "Sistemas embebidos", "Cloud"],
+  enfoque:   ["Backend", "Inteligencia Artificial", "Machine Learning", "Sistemas embebidos", "Cloud"],
   ingles:    "B2",
 };
 ```
