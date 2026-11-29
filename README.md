@@ -21,11 +21,10 @@ Estudiante de **Tecnología en Desarrollo de Sistemas Informáticos** en la Univ
 
 ```js
 const neiver = {
-  ubicacion:  "Bucaramanga, Colombia",
-  estudia:    "Tecnología en Desarrollo de Sistemas Informáticos — UTS",
-  enfoque:    ["APIs REST", "Full Stack", "IoT", "Visión artificial"],
-  aprendiendo: "Model Context Protocol (MCP)",
-  ingles:     "B2",
+  ubicacion: "Bucaramanga, Colombia",
+  estudia:   "Tecnología en Desarrollo de Sistemas Informáticos — UTS",
+  enfoque:   ["Backend", "Machine Learning", "Sistemas embebidos", "Cloud"],
+  ingles:    "B2",
 };
 ```
 
