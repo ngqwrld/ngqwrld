@@ -15,13 +15,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58a6ff&height=2&section=header" />
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
 Estudiante de **Tecnología en Desarrollo de Sistemas Informáticos** en la Universitaria Tecnológica de Santander, con enfoque en desarrollo de software, sistemas embebidos e inteligencia artificial. Trabajo con tecnologías de frontend, backend y mobile, y como parte de mi formación he desarrollado proyectos que integran hardware IoT con modelos de IA. Actualmente explorando **Model Context Protocol (MCP)** como puente entre herramientas externas y sistemas inteligentes.
 
 ```js
 const neiver = {
-  ubicacion:  "Bucaramanga, Colombia 🇨🇴",
+  ubicacion:  "Bucaramanga, Colombia",
   estudia:    "Tecnología en Desarrollo de Sistemas Informáticos — UTS",
   enfoque:    ["Desarrollo web", "IoT", "Visión artificial"],
   aprendiendo: "Model Context Protocol (MCP)",
@@ -31,11 +31,11 @@ const neiver = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58a6ff&height=2&section=header" />
 
-## 🚀 Proyecto destacado
+## Proyecto destacado
 
 <div align="center">
 
-### 📡 Ocupación de los módulos de tutoría · UTS
+### Ocupación de los módulos de tutoría · UTS
 
 *Trabajo de grado: «Sistema inteligente de monitoreo en tiempo real para la gestión de ocupación en módulos de tutoría»*
 
@@ -51,20 +51,20 @@ Muestra en tiempo real cuántas sillas están libres en los módulos de tutoría
 <tr>
 <td width="50%" valign="top">
 
-**⚙️ Lo que hace**
-- 🗺️ Mapa del sótano con los **27 módulos** y sala en **3D** (Three.js)
-- 🔐 Panel para tutores y administradores con código al correo
-- 📅 Reconoce los **festivos de Colombia** (Ley 51 de 1983)
-- 📧 Aviso por correo si una cámara deja de enviar lecturas
+**Lo que hace**
+- Mapa del sótano con los **27 módulos** y sala en **3D** (Three.js)
+- Panel para tutores y administradores con código al correo
+- Reconoce los **festivos de Colombia** (Ley 51 de 1983)
+- Aviso por correo si una cámara deja de enviar lecturas
 
 </td>
 <td width="50%" valign="top">
 
-**🛡️ Privacidad primero**
-- 📸 Las fotos se analizan en memoria y **nunca se guardan**
-- 🔑 La cámara se autentica con clave (`X-API-Key`)
-- 🧱 Seguridad por filas (RLS) en la base de datos
-- 🤫 Secretos solo en variables de entorno
+**Privacidad primero**
+- Las fotos se analizan en memoria y **nunca se guardan**
+- La cámara se autentica con clave (`X-API-Key`)
+- Seguridad por filas (RLS) en la base de datos
+- Secretos solo en variables de entorno
 
 </td>
 </tr>
@@ -84,14 +84,14 @@ Muestra en tiempo real cuántas sillas están libres en los módulos de tutoría
 
 <br/>
 
-[![Ver en vivo](https://img.shields.io/badge/▶%20Ver%20en%20vivo-ocupacion--modulos--uts.vercel.app-58a6ff?style=for-the-badge)](https://ocupacion-modulos-uts.vercel.app)
+[![Ver en vivo](https://img.shields.io/badge/Ver%20en%20vivo-ocupacion--modulos--uts.vercel.app-58a6ff?style=for-the-badge)](https://ocupacion-modulos-uts.vercel.app)
 [![Código](https://img.shields.io/badge/Ver%20código-proyecto--tutoria-24292f?style=for-the-badge&logo=github)](https://github.com/ngqwrld/proyecto-tutoria)
 
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58a6ff&height=2&section=header" />
 
-## 🛠️ Stack tecnológico
+## Stack tecnológico
 
 <div align="center">
 
@@ -115,7 +115,7 @@ Muestra en tiempo real cuántas sillas están libres en los módulos de tutoría
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58a6ff&height=2&section=header" />
 
-## 📂 Otros proyectos
+## Otros proyectos
 
 <div align="center">
 
@@ -126,14 +126,14 @@ Muestra en tiempo real cuántas sillas están libres en los módulos de tutoría
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| 🤖 **Nuvio Gemini Recommender** | Motor de recomendación de contenido impulsado por Google Gemini | JavaScript · Gemini API |
-| 🔌 **Integración MCP** | Conexión de herramientas y servicios externos a sistemas de IA mediante Model Context Protocol | MCP · Python · IA |
-| 📱 **Aplicaciones móviles** | Dos apps con autenticación, almacenamiento y base de datos en tiempo real | React · Firebase · Kotlin |
-| ☕ **Aplicación web Java** | Aplicación web con lógica de negocio en backend y base de datos relacional | Java · Spring · SQL |
+| **Nuvio Gemini Recommender** | Motor de recomendación de contenido impulsado por Google Gemini | JavaScript · Gemini API |
+| **Integración MCP** | Conexión de herramientas y servicios externos a sistemas de IA mediante Model Context Protocol | MCP · Python · IA |
+| **Aplicaciones móviles** | Dos apps con autenticación, almacenamiento y base de datos en tiempo real | React · Firebase · Kotlin |
+| **Aplicación web Java** | Aplicación web con lógica de negocio en backend y base de datos relacional | Java · Spring · SQL |
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58a6ff&height=2&section=header" />
 
-## 📊 Estadísticas
+## Estadísticas
 
 <div align="center">
 
