@@ -2,7 +2,7 @@
 
 <img width="100%" src="./assets/banner-neiver.svg" alt="Neiver Granados — Desarrollador de Software · IoT · Inteligencia Artificial" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Visi%C3%B3n+artificial+con+YOLO11n+y+ONNX+Runtime;IoT+con+ESP32-CAM%3A+del+hardware+a+la+nube;APIs+REST+con+FastAPI+y+Spring+Boot;Full+Stack%3A+React+%C2%B7+JavaScript+%C2%B7+PostgreSQL;Despliegue+en+la+nube%3A+Render+%C2%B7+Vercel+%C2%B7+Supabase;Model+Context+Protocol+%28MCP%29+%E2%86%92+IA+conectada" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Python+%C2%B7+Rust+%C2%B7+Java+%C2%B7+Kotlin+%C2%B7+JavaScript+%C2%B7+PHP;Visi%C3%B3n+artificial+con+YOLO11n+y+ONNX+Runtime;IoT+con+ESP32-CAM%3A+del+hardware+a+la+nube;APIs+REST+con+FastAPI+y+Spring+Boot;Full+Stack%3A+React+%C2%B7+JavaScript+%C2%B7+PostgreSQL;Despliegue+en+la+nube%3A+Render+%C2%B7+Vercel+%C2%B7+Supabase;Model+Context+Protocol+%28MCP%29+%E2%86%92+IA+conectada" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -96,7 +96,7 @@ Muestra en tiempo real cuántas sillas están libres en los módulos de tutoría
 <div align="center">
 
 **Lenguajes**<br/>
-<img src="https://skillicons.dev/icons?i=java,kotlin,py,js,php,cpp,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,rust,java,kotlin,js,php,cpp,html,css&theme=dark" />
 
 **Frontend · Mobile**<br/>
 <img src="https://skillicons.dev/icons?i=react,flutter,androidstudio,threejs&theme=dark" />
